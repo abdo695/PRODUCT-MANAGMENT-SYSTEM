@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>لعبة XO</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+ <div class="crud">
+  <!-- ========head======== -->
+  <div class="head">
+    <h2>crud</h2>
+    <p>PRODUCT MANAGMENT SYSTEM</p>
+
+  </div>
+
+  <!-- =========inputs========= -->
+  <div class="inputs">
+    <input type="text" id="title" placeholder="title">
+    <!-- --------price-------- -->
+
+    <div class="price">
+      <input onkeyup="gettotal()" type="number" id="price" placeholder="price">
+      <!-- ---------taxes-------- -->
+
+      <input onkeyup="gettotal()" type="number" id="taxes" placeholder="taxes">
+
+      <!-- -----------ads----------- -->
+
+      <input onkeyup="gettotal()" type="number" id="ads" placeholder="ads">
+
+      <!-- -----------discount----------- -->
+
+      <input onkeyup="gettotal()" type="number" id="discount" placeholder="discont">
+
+      <!-- ----------total------------- -->
+
+      <small id="total">0000</small>
+
+
+
+
+
+    </div>
+    <input type="number" id="count" placeholder="count">
+
+    <!-- -----------count----------- -->
+
+    <input type="" id="category" placeholder="category">
+
+    <!-- -------------button--------- -->
+
+    <button id="submit">Create</button>
+
+  </div>
+
+  <!-- ========outputs========= -->
+  <div class="outputs"></div>
+  <div class="searchBlock">
+    <input type="text" id="search" placeholder="Search">
+    <div class="btnSearch">
+      <button id="searchTitle">Search By Title</button>
+      <button id="searchCategory">Search By Category</button>
+
+    </div>
+    <div id="deleteAll"></div>
+    <!-- -----------table----------- -->
+    <table>
+      <tr>
+        <th>id</th>
+        <th>title</th>
+        <th>price</th>
+        <th>taxes</th>
+        <th>ads</th>
+        <th>discount</th>
+        <th>total</th>
+        <th>category</th>
+        <th>update</th>
+        <th>delete</th>
+
+      </tr>
+      <tbody id="tbody">
+        <!--  -->
+        
+      </tbody>
+    </table>
+  </div>
+
+ </div>
+
+  <script src="scripts/main.js"></script>
+
+  
+</body>
+</html>
+
